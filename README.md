@@ -18,6 +18,7 @@
 | Глава | Ноутбук | Данные |
 | --- | --- | --- |
 | 1. [Как модель пишет](https://newruntime.com/product-studies/ru/generative-models/how-a-model-writes/) | [gm-01-how-a-model-writes.ru.ipynb](gm-01-how-a-model-writes.ru.ipynb) · [открыть в Colab](https://colab.research.google.com/github/mbakuzi73/product-studies-notebooks/blob/main/gm-01-how-a-model-writes.ru.ipynb) | [Открытая модель Qwen, 0,5 млрд параметров, и 12 учебных поездок](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GPTQ-Int4): Команда Qwen и авторы курса, Apache 2.0 на модель |
+| 3. [Инструкция и примеры](https://newruntime.com/product-studies/ru/generative-models/prompts-and-examples/) | [gm-03-prompts-and-examples.ru.ipynb](gm-03-prompts-and-examples.ru.ipynb) · [открыть в Colab](https://colab.research.google.com/github/mbakuzi73/product-studies-notebooks/blob/main/gm-03-prompts-and-examples.ru.ipynb) | [BANKING77](https://huggingface.co/datasets/PolyAI/banking77): PolyAI (Iñigo Casanueva, Tadas Temčinas, Daniela Gerz, Matthew Henderson, Ivan Vulić), CC BY 4.0 |
 <!-- /chapters -->
 
 ## Как запустить
