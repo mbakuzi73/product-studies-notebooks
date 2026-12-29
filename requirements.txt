@@ -10,3 +10,5 @@ safetensors
 tokenizers
 torch
 transformers
+chronos-forecasting==3.0.0
+statsmodels
