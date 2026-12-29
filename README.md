@@ -4,7 +4,8 @@
 
 | Глава | Ноутбук | Данные |
 | --- | --- | --- |
-| 3. Деревья и бустинг | [03-trees-and-boosting.ru.ipynb](03-trees-and-boosting.ru.ipynb) · [открыть в Colab](https://colab.research.google.com/github/mbakuzi73/product-studies-notebooks/blob/main/03-trees-and-boosting.ru.ipynb) | [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing): S. Moro, P. Rita, P. Cortez, CC BY 4.0 |
+| 1. [Как модель учится](https://newruntime.com/product-studies/ru/machine-learning/how-models-learn/) | [01-how-models-learn.ru.ipynb](01-how-models-learn.ru.ipynb) · [открыть в Colab](https://colab.research.google.com/github/mbakuzi73/product-studies-notebooks/blob/main/01-how-models-learn.ru.ipynb) | [Apartment for Rent Classified](https://archive.ics.uci.edu/dataset/555/apartment+for+rent+classified): Архив машинного обучения Калифорнийского университета в Ирвайне, 2019 год. Имена авторов не указаны, CC BY 4.0 |
+| 3. [Деревья и бустинг](https://newruntime.com/product-studies/ru/machine-learning/trees-and-boosting/) | [03-trees-and-boosting.ru.ipynb](03-trees-and-boosting.ru.ipynb) · [открыть в Colab](https://colab.research.google.com/github/mbakuzi73/product-studies-notebooks/blob/main/03-trees-and-boosting.ru.ipynb) | [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing): S. Moro, P. Rita, P. Cortez, CC BY 4.0 |
 
 ## Как запустить
 
