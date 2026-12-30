@@ -18,3 +18,4 @@ pillow
 timm
 torchvision
 threadpoolctl
+certifi
