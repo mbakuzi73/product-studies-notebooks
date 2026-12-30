@@ -12,3 +12,8 @@ torch
 transformers
 chronos-forecasting==3.0.0
 statsmodels
+ipywidgets
+opencv-python-headless
+pillow
+timm
+torchvision
