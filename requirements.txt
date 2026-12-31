@@ -19,3 +19,5 @@ timm
 torchvision
 threadpoolctl
 certifi
+joblib
+streamlit==1.45.1
